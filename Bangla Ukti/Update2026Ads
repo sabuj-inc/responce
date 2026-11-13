@@ -1,4 +1,4 @@
 {
-	"loadInterstitial": true,
+	"loadInterstitial": false,
 	"adLoadTimer": 1000
 }
